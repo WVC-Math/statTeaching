@@ -25,7 +25,8 @@ The workflow in `.github/workflows/netflix-top10.yml` runs
 has appeared. To refresh right away: **Actions → Netflix Top 10 weekly download → Run workflow**.
 
 To run the notebook on your own computer, open it in Jupyter and choose
-**Restart & Run All**. It prints the full path of every file it saves. Set
+**Restart & Run All**. It prints the full path of every file it saves. In Google Colab,
+it also sends the new CSV files to your browser's Downloads folder. Set
 `PUSH_TO_GITHUB = True` in its Settings cell to push from your computer instead.
 
 ## Source
