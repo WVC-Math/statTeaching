@@ -14,9 +14,23 @@ It has all of Netflix's columns plus two derived ones, `format` (Film/TV) and
 | `netflix_top10_global_through_…_downloaded_….tsv` | Netflix's file exactly as published |
 | `netflix_top10_global_through_…_downloaded_….csv` | Same data as CSV |
 | `netflix_top10_teaching_through_…_downloaded_….csv` | Same data plus `format` and `language` |
+| `netflix_top10_teaching_latest.csv` | Newest teaching CSV under a fixed name |
 | `download_log.csv` | One row per saved download |
 
 **through** is the last Sunday in the data; **downloaded** is the day it was fetched.
+
+## Use it in CODAP
+
+[Open the Netflix Top 10 plugin in CODAP](https://codap.concord.org/app/?di=https://wvc-math.github.io/statTeaching/netflix-top10/codap/index.html)
+
+The plugin ([`codap/index.html`](codap/index.html)) loads the latest data and lets students
+choose weeks, lists (Films/TV × English/Non-English), every week or debut week only, and a flat or
+grouped table, then sends the cases to a CODAP table. It needs GitHub Pages turned on for this
+repository (Settings → Pages → Deploy from branch `main`, folder `/ (root)`).
+
+For a direct link that never changes, use
+`https://raw.githubusercontent.com/WVC-Math/statTeaching/main/netflix-top10/netflix_data/netflix_top10_teaching_latest.csv`
+in Colab (`pd.read_csv(url)`), Google Sheets or CODAP's *Import from URL*.
 
 ## How it refreshes
 
